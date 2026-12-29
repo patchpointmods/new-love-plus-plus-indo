@@ -94,14 +94,14 @@ Paket ini file mod saja, game tidak ikut dibagikan.
 ▸ Sebagian kecil teks yang menyatu dengan ilustrasi/foto/signage
 
 
-## Cara pasang
-1. Backup save data yang sudah ada (jika ada) ke tempat aman. Ini langkah pertama, jangan dilewati.
-2. Download New-Love-Plus-Plus-Bahasa-Indonesia-3DS-v1.0.zip, lalu extract zip-nya.
-3. Di folder Games/Azahar/load/mods/, rename folder lama 00040000000F4E00 jadi 00040000000F4E00-lama kalau folder itu sudah ada. Jangan digabung, jangan ditimpa.
-4. Dari hasil extract masuk load/mods/, salin folder 00040000000F4E00 ke Games/Azahar/load/mods/.
-5. Cek isi folder baru ada romfs dan romfs_ext, bukan folder dobel.
-6. Tutup Azahar sepenuhnya (swipe dari recent apps), buka lagi, lalu jalankan New Love Plus+ region Jepang.
-7. Zip mod tidak perlu masuk folder emulator, yang disalin foldernya saja.
+## Cara pasang mod New Love Plus+ Bahasa Indonesia
+1. Backup dulu save data kamu (jika ada) ke tempat aman. Jangan dilewati ya.
+2. Download file New-Love-Plus-Plus-Bahasa-Indonesia-3DS-v1.0.zip, lalu extract.
+3. Buka folder Games/Azahar/load/mods/. Kalau di situ sudah ada folder 00040000000F4E00, rename jadi 00040000000F4E00-lama. Jangan digabung atau ditimpa.
+4. Dari hasil extract, salin folder 00040000000F4E00 ke Games/Azahar/load/mods/.
+5. Cek isi folder barunya: harus ada folder romfs dan romfs_ext. Kalau isinya folder 00040000000F4E00 lagi, berarti dobel, keluarkan isinya satu tingkat.
+6. Tutup Azahar sampai bersih dari recent apps, buka lagi, lalu jalankan New Love Plus+ versi Jepang.
+Catatan: yang disalin foldernya saja, file zip-nya tidak perlu masuk folder emulator.
 
 ## Note
 MD5 New-Love-Plus-Plus-Bahasa-Indonesia-3DS-v1.0.zip: 68f29ac0fad8fc9b78bb071df197543f
