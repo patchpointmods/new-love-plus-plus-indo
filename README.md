@@ -33,6 +33,20 @@ Screenshot:
 <img src="https://patchpoint.web.id/assets/love-plus-shot-4.webp" width="49%" alt="Profil dan keyboard — Bahasa Indonesia">
 </p>
 
+<p align="center">
+<img src="https://patchpoint.web.id/assets/love-plus-shot-5.webp" width="49%" alt="Pilihan dialog Takane — Bahasa Indonesia">
+<img src="https://patchpoint.web.id/assets/love-plus-shot-6.webp" width="49%" alt="Pilihan pulang bareng — Bahasa Indonesia">
+</p>
+
+<p align="center">
+<img src="https://patchpoint.web.id/assets/love-plus-shot-7.webp" width="49%" alt="Jalur Sekolah — Bahasa Indonesia">
+<img src="https://patchpoint.web.id/assets/love-plus-shot-8.webp" width="49%" alt="Dialog Anegasaki — Bahasa Indonesia">
+</p>
+
+<p align="center">
+<img src="https://patchpoint.web.id/assets/love-plus-shot-9.webp" width="49%" alt="Dialog Otori — Bahasa Indonesia">
+</p>
+
 Mod fan-made Bahasa Indonesia untuk New Love Plus+ di Nintendo 3DS.
 Paketnya folder mod untuk emulator Azahar Android, tinggal salin folder.
 Mod gratis, yang beli berarti ketipu.
