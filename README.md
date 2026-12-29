@@ -93,12 +93,6 @@ Paket ini file mod saja, game tidak ikut dibagikan.
 ▸ Mode percakapan suara dan kata kunci suara, tetap bahasa Jepang karena game hanya mengenali kata Jepang
 ▸ Sebagian kecil teks yang menyatu dengan ilustrasi/foto/signage
 
-## Download yang mana?
-Satu paket ini untuk Azahar Android, tidak ada paket terpisah.
-Paket ini bukan untuk 3DS asli / CFW Luma.
-
-Emulator (Azahar Android):
-**New-Love-Plus-Plus-Bahasa-Indonesia-3DS-v1.0.zip**
 
 ## Cara pasang
 1. Backup save data yang sudah ada (jika ada) ke tempat aman. Ini langkah pertama, jangan dilewati.
